@@ -54,12 +54,9 @@ Tu peux également épingler tes meilleurs dépôts directement sur ton profil G
 
 ## Activité GitHub
 
-<div align="center">
+Retrouvez mes contributions, mes dépôts publics et mon activité directement sur GitHub.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=BestGameClips&amp;show_icons=false&amp;hide_title=true&amp;hide_border=true&amp;theme=transparent&amp;locale=fr" alt="Statistiques GitHub de BestGameClips" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BestGameClips&amp;layout=compact&amp;hide_border=true&amp;theme=transparent&amp;locale=fr" alt="Répartition des langages dans les dépôts GitHub" />
-
-</div>
+[Consulter mon activité et mes contributions](https://github.com/BestGameClips?tab=overview) · [Explorer mes dépôts](https://github.com/BestGameClips?tab=repositories)
 
 ## Contact et collaboration
 
