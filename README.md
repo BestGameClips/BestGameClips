@@ -1,89 +1,76 @@
-[README.md](https://github.com/user-attachments/files/35673895/README.md)
-## Hi there 👋
 <div align="center">
 
-# 👾 BestGameClips
+# BestGameClips
 
-### Développeur indépendant • Projets personnels • Passion pour le code
+**Développeur indépendant | Projets personnels & expérimentation**
 
-![GitHub](https://img.shields.io/badge/GitHub-BestGameClips-181717?style=for-the-badge&logo=github&logoColor=white)
-![Status](https://img.shields.io/badge/Status-En%20apprentissage-8257E5?style=for-the-badge)
+Concevoir, développer et apprendre à travers des projets concrets.
+
+[![GitHub](https://img.shields.io/badge/GitHub-BestGameClips-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BestGameClips)
+[![Repositories](https://img.shields.io/badge/Portfolio-Projets-475569?style=flat-square)](https://github.com/BestGameClips?tab=repositories)
+
+[À propos](#à-propos) · [Projets](#projets-personnels) · [Approche](#approche-de-développement) · [Activité](#activité-github)
 
 </div>
 
 ---
 
-## 👋 À propos de moi
+## À propos
 
-Salut ! Moi, c'est **BestGameClips**, un développeur passionné par l'informatique et la création de projets personnels.
+Je suis **BestGameClips**, développeur indépendant par passion. Je consacre une partie de mon temps libre à la conception et au développement de projets personnels, à l'exploration de nouvelles technologies et à l'amélioration de mes compétences techniques.
 
-J'aime découvrir de nouvelles technologies, expérimenter des idées et transformer mes concepts en projets concrets. Je développe avant tout par passion et pour apprendre.
+Ce profil rassemble mes expérimentations, mes réalisations et les projets que je fais évoluer au fil de mon apprentissage.
 
-- 💻 Développement de projets personnels
-- 🌱 Apprentissage continu
-- 🎮 Passion pour l'univers du gaming
-- 🚀 Envie de créer et de progresser
+## Projets personnels
 
-## 🛠️ Technologies
-
-<!-- Ajoute ici uniquement les langages et outils que tu utilises réellement. -->
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-## 📂 Mes projets
-
-Je travaille sur différents projets personnels pour expérimenter, apprendre et développer ma créativité.
-
-<!-- Ajoute tes projets avec ce modèle :
-### Nom du projet
-Courte description du projet.
-[Voir le projet](URL_DU_DEPOT)
--->
-
-[**Découvrir mes dépôts →**](https://github.com/BestGameClips?tab=repositories)
-
-## 📊 Statistiques GitHub
-
-<div align="center">
-
-![Statistiques GitHub](https://github-readme-stats.vercel.app/api?username=BestGameClips&show_icons=true&theme=tokyonight&hide_border=true&locale=fr)
-
-![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=BestGameClips&layout=compact&theme=tokyonight&hide_border=true&locale=fr)
-
-</div>
-
-## 🎯 Mes objectifs
-
-- Approfondir mes connaissances en programmation.
-- Créer de nouveaux projets utiles et originaux.
-- Améliorer la qualité de mon code.
-- Découvrir de nouvelles technologies.
-
-## 🔗 Me retrouver
-
-[![GitHub](https://img.shields.io/badge/Mon%20profil-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/BestGameClips)
-
----
-
-<div align="center">
-
-**Imagine. Code. Create. Repeat.**
-
-⭐ Merci d'avoir visité mon profil !
-
-</div>
+Mes dépôts reflètent mon intérêt pour la création de solutions, l'expérimentation et la programmation. Chaque projet constitue une occasion d'approfondir mes connaissances et de concrétiser de nouvelles idées.
 
 <!--
-**BestGameClips/BestGameClips** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Pour présenter tes projets, décommente et personnalise ce tableau.
 
-Here are some ideas to get you started:
+| Projet | Description | État |
+| :--- | :--- | :--- |
+| [Nom du projet](URL_DU_DEPOT) | Description concise du projet. | En développement |
+| [Nom du projet](URL_DU_DEPOT) | Description concise du projet. | Terminé |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Tu peux également épingler tes meilleurs dépôts directement sur ton profil GitHub.
 -->
+
+[Consulter l'ensemble de mes projets](https://github.com/BestGameClips?tab=repositories)
+
+## Approche de développement
+
+- **Lisibilité** — privilégier un code clair, structuré et compréhensible.
+- **Maintenabilité** — construire des projets capables d'évoluer dans le temps.
+- **Expérimentation** — explorer différentes solutions et apprendre de chaque itération.
+- **Documentation** — rendre les projets accessibles et simples à comprendre.
+- **Progression continue** — améliorer mes pratiques au fil des réalisations.
+
+## Environnement technique
+
+[![GitHub](https://img.shields.io/badge/GitHub-Gestion%20de%20projets-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BestGameClips)
+
+<!-- Ajouter ici les langages, frameworks et outils réellement utilisés. -->
+
+## Activité GitHub
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=BestGameClips&amp;show_icons=false&amp;hide_title=true&amp;hide_border=true&amp;theme=transparent&amp;locale=fr" alt="Statistiques GitHub de BestGameClips" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BestGameClips&amp;layout=compact&amp;hide_border=true&amp;theme=transparent&amp;locale=fr" alt="Répartition des langages dans les dépôts GitHub" />
+
+</div>
+
+## Contact et collaboration
+
+Pour découvrir mon travail, proposer une amélioration ou échanger autour d'un projet, vous pouvez consulter mon profil ou utiliser les discussions et les issues des dépôts concernés, lorsqu'elles sont activées.
+
+[Profil GitHub](https://github.com/BestGameClips) · [Dépôts publics](https://github.com/BestGameClips?tab=repositories)
+
+---
+
+<div align="center">
+
+<sub>BestGameClips — Développement indépendant & projets personnels.</sub>
+
+</div>
